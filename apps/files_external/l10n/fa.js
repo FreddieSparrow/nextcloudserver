@@ -49,7 +49,6 @@ OC.L10N.register(
     "Kerberos default realm, defaults to \"WORKGROUP\"" : "Kerberos default realm, defaults to \"WORKGROUP\"",
     "Kerberos ticket Apache mode" : "Kerberos ticket Apache mode",
     "Kerberos ticket" : "تیکت کربروس",
-    "Amazon S3" : "Amazon S3",
     "Bucket" : "باکت",
     "Hostname" : "نام میزبان",
     "Port" : "درگاه",

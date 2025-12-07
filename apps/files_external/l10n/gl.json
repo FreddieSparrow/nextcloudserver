@@ -47,7 +47,7 @@
     "Kerberos default realm, defaults to \"WORKGROUP\"" : "Dominio predeterminado de Kerberos, o valor predeterminado é «WORKGROUP»",
     "Kerberos ticket Apache mode" : "Billete Kerberos modo Apache",
     "Kerberos ticket" : "Billete Kerberos",
-    "Amazon S3" : "Amazon S3",
+    "S3 Storage" : "Almacenamento S3",
     "Bucket" : "Bucket",
     "Hostname" : "Nome de máquina",
     "Port" : "Porto",

@@ -49,7 +49,6 @@ OC.L10N.register(
     "Kerberos default realm, defaults to \"WORKGROUP\"" : "Используемая по умолчанию область Kerberos (если не задано, будет использоваться область «WORKGROUP»)",
     "Kerberos ticket Apache mode" : "Режим Kerberos с авторизацией через Apache",
     "Kerberos ticket" : "Kerberos тикет",
-    "Amazon S3" : "Amazon S3",
     "Bucket" : "Корзина",
     "Hostname" : "Имя хоста",
     "Port" : "Порт",
