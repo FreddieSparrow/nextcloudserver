@@ -10,6 +10,8 @@ namespace NCU\Security\Signature\Exceptions;
 
 /**
  * @experimental 31.0.0
+ * @deprecated 32.0.0 use \OCP\Security\Signature\SignatoryException
+ * @psalm-suppress DeprecatedClass
  */
 class SignatoryException extends SignatureException {
 }

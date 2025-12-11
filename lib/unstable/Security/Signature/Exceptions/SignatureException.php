@@ -12,6 +12,7 @@ use Exception;
 
 /**
  * @experimental 31.0.0
+ * @deprecated 32.0.0 use \OCP\Security\Signature\SignatureException
  */
 class SignatureException extends Exception {
 }

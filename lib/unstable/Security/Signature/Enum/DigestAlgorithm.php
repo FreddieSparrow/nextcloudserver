@@ -12,11 +12,16 @@ namespace NCU\Security\Signature\Enum;
  * list of available algorithm when generating digest from body
  *
  * @experimental 31.0.0
+ * @deprecated 32.0.0 use \OCP\Security\Signature\DigestAlgorithm
  */
 enum DigestAlgorithm: string {
-	/** @experimental 31.0.0 */
+	/** @experimental 31.0.0
+	 * @deprecated 32.0.0 use \OCP\Security\Signature\DigestAlgorithm
+	 */
 	case SHA256 = 'SHA-256';
-	/** @experimental 31.0.0 */
+	/** @experimental 31.0.0
+	 * @deprecated 32.0.0 use \OCP\Security\Signature\DigestAlgorithm
+	 */
 	case SHA512 = 'SHA-512';
 
 	/**
@@ -24,6 +29,8 @@ enum DigestAlgorithm: string {
 	 *
 	 * @return string
 	 * @experimental 31.0.0
+	 * @deprecated 32.0.0 use \OCP\Security\Signature\DigestAlgorithm
+	 * @psalm-suppress DeprecatedConstant
 	 */
 	public function getHashingAlgorithm(): string {
 		return match($this) {

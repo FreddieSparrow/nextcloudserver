@@ -15,10 +15,15 @@ namespace NCU\Security\Signature\Enum;
  * - BROKEN = the remote instance does not use the same key pairs than previously
  *
  * @experimental 31.0.0
+ * @deprecated 32.0.0 use \OCP\Security\Signature\SignatoryStatus
  */
 enum SignatoryStatus: int {
-	/** @experimental 31.0.0 */
+	/** @experimental 31.0.0
+	 * @deprecated 32.0.0 use \OCP\Security\Signature\SignatoryStatus
+	 */
 	case SYNCED = 1;
-	/** @experimental 31.0.0 */
+	/** @experimental 31.0.0
+	 * @deprecated 32.0.0 use \OCP\Security\Signature\SignatoryStatus
+	 */
 	case BROKEN = 9;
 }
